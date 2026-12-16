@@ -11,54 +11,27 @@
     * { box-sizing: border-box; }
     html, body {
       margin: 0;
-      padding: 20px;
+      padding: 0;
       width: 100%;
       height: 100%;
+      overflow: hidden;
       background-color: #1a365d;
-      font-family: sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: #ffffff;
     }
-    img {
-      width: 110px;
-      height: 110px;
-      border-radius: 22px;
-      margin-bottom: 18px;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
-    }
-    h2 {
-      margin: 0 0 8px 0;
-      font-size: 1.3rem;
-    }
-    p {
-      margin: 0 0 24px 0;
-      font-size: 0.95rem;
-      color: #cbd5e1;
-    }
-    .btn {
-      display: inline-block;
-      background-color: #2563eb;
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: bold;
-      padding: 14px 28px;
-      border-radius: 12px;
-      font-size: 1rem;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    iframe {
+      width: 100%;
+      height: calc(100% + 36px);
+      margin-top: -36px;
+      border: none;
+      display: block;
     }
   </style>
 </head>
 <body>
-  <img src="icon-512.png" alt="Insignia Colegio Los Agustinos">
-  <h2>Portal Académico</h2>
-  <p>Colegio Los Agustinos · Talca</p>
-  <a class="btn" href="intent://script.google.com/macros/s/AKfycbwgeU-azb5OKC1dJfu102FQKVdHcaFRd7J5SmS_rmCZ38RXmfjo-b8aR_7Du0WSwSRq/exec#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fscript.google.com%2Fmacros%2Fs%2FAKfycbwgeU-azb5OKC1dJfu102FQKVdHcaFRd7J5SmS_rmCZ38RXmfjo-b8aR_7Du0WSwSRq%2Fexec;end">
-    Ingresar al Portal
-  </a>
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbwgeU-azb5OKC1dJfu102FQKVdHcaFRd7J5SmS_rmCZ38RXmfjo-b8aR_7Du0WSwSRq/exec"
+    sandbox="allow-scripts allow-forms allow-popups allow-modals"
+    allowfullscreen>
+  </iframe>
 
   <script>
     if ('serviceWorker' in navigator) {
