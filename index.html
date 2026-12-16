@@ -29,15 +29,9 @@
 <body>
   <iframe 
     src="https://script.google.com/macros/s/AKfycbwgeU-azb5OKC1dJfu102FQKVdHcaFRd7J5SmS_rmCZ38RXmfjo-b8aR_7Du0WSwSRq/exec"
-    sandbox="allow-scripts allow-forms allow-popups allow-modals"
+    sandbox="allow-scripts allow-forms allow-popups allow-modals allow-same-origin"
     referrerpolicy="no-referrer"
     allowfullscreen>
   </iframe>
-
-  <script>
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
-    }
-  </script>
 </body>
 </html>
