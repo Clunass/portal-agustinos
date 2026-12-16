@@ -48,12 +48,7 @@
       padding: 14px 28px;
       border-radius: 12px;
       font-size: 1rem;
-      border: none;
-      cursor: pointer;
       box-shadow: 0 4px 12px rgba(0,0,0,0.25);
-    }
-    .btn:active {
-      background-color: #1d4ed8;
     }
   </style>
 </head>
@@ -61,17 +56,11 @@
   <img src="icon-512.png" alt="Insignia Colegio Los Agustinos">
   <h2>Portal Académico</h2>
   <p>Colegio Los Agustinos · Talca</p>
-  <button class="btn" onclick="abrirPortal()">
+  <a class="btn" href="intent://script.google.com/macros/s/AKfycbwgeU-azb5OKC1dJfu102FQKVdHcaFRd7J5SmS_rmCZ38RXmfjo-b8aR_7Du0WSwSRq/exec#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fscript.google.com%2Fmacros%2Fs%2FAKfycbwgeU-azb5OKC1dJfu102FQKVdHcaFRd7J5SmS_rmCZ38RXmfjo-b8aR_7Du0WSwSRq%2Fexec;end">
     Ingresar al Portal
-  </button>
+  </a>
 
   <script>
-    const URL_PORTAL = "https://script.google.com/macros/s/AKfycbwgeU-azb5OKC1dJfu102FQKVdHcaFRd7J5SmS_rmCZ38RXmfjo-b8aR_7Du0WSwSRq/exec";
-
-    function abrirPortal() {
-      window.location.href = URL_PORTAL;
-    }
-
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('./sw.js').catch(() => {});
     }
